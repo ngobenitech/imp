@@ -1,0 +1,4 @@
+
+FAILED LOGIN: user admin from 192.168.1.55
+POWERSHELL EXECUTION: EncodedCommand detected
+AZURE LOGIN: South Africa -> Russia within 5 minutes

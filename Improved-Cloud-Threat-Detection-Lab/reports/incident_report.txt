@@ -1,0 +1,6 @@
+
+Cloud Threat Detection Incident Report
+
+1. Multiple failed RDP logins detected
+2. Encoded PowerShell command execution observed
+3. Impossible travel Azure login identified
